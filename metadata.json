@@ -1,0 +1,7 @@
+{
+  "name": "Smart Bot - AI Assistant",
+  "description": "An all-in-one AI assistant for chatting, content creation, image generation, and productivity.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
